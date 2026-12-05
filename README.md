@@ -1,4 +1,4 @@
-# 💳 Wallet Service: Onion + Hexagonal Architecture 실습
+# Wallet Service: Onion + Hexagonal Architecture 실습
 
 이 프로젝트는 **양파 아키텍처**(Onion Architecture)의 계층 구조와 **헥사고날 아키텍처**(Hexagonal Architecture)의 포트 앤 어댑터(Ports and Adapters) 패턴을 결합하여 설계된 스프링 부트 기반의 결제 시스템 예제입니다.
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📚 아키텍처 상세 설명
+## 아키텍처 상세 설명
 
 이 프로젝트는 현대 소프트웨어 설계의 두 가지 핵심 아키텍처를 접목하여 시스템의 견고함을 확보했습니다.
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 📁 프로젝트 구조 (Package Structure)
+## 프로젝트 구조 (Package Structure)
 
 ```text
 io.fintech.wallet
@@ -60,7 +60,7 @@ io.fintech.wallet
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 * **Language:** Java 17
 * **Framework:** Spring Boot 3.5.9
@@ -70,7 +70,7 @@ io.fintech.wallet
 
 ---
 
-## 💡 핵심 설계 포인트 (Design Strategy)
+## 핵심 설계 포인트 (Design Strategy)
 
 ### 1. 도메인 모델의 순수성 (Domain Purity)
 `domain.model.Wallet` 클래스는 `@Entity`나 `@Component` 같은 프레임워크 어노테이션을 전혀 사용하지 않습니다. 이는 특정 기술에 종속되지 않은 순수한 비즈니스 로직의 힘을 보여줍니다.
@@ -83,7 +83,7 @@ io.fintech.wallet
 
 ---
 
-## 🚀 실행 및 테스트 가이드 (Getting Started)
+## 실행 및 테스트 가이드 (Getting Started)
 
 ### 1. 인프라 준비 (Docker)
 프로젝트 루트 폴더에서 다음 명령어를 실행하여 MySQL 컨테이너를 구동합니다.
